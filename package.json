@@ -1,0 +1,17 @@
+{
+  "name": "desafio-mocks",
+  "version": "1.0.0",
+  "description": "Entrega N1 - Mocks y Generación de Datos",
+  "main": "src/app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^9.5.0",
+    "bcrypt": "^5.1.1",
+    "express": "^4.21.2",
+    "mongoose": "^8.10.1"
+  }
+}
